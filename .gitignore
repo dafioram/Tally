@@ -1,0 +1,26 @@
+# Dependencies (only needed to run the tests)
+node_modules/
+package-lock.json
+
+# Test output
+tests/screenshots/
+test-results/
+playwright-report/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Logs and local env
+*.log
+npm-debug.log*
+.env
+.env.*
+
+# Single-file build output (npm run build:single)
+dist/

@@ -1,0 +1,16 @@
+{
+  "name": "tally-score-keeper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static, offline-first score keeper PWA. No build step \u2014 the site is the files in this folder.",
+  "type": "module",
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "test": "node tests/run.mjs",
+    "test:headed": "node tests/run.mjs --headed",
+    "build:single": "node scripts/build-single-file.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.0"
+  }
+}

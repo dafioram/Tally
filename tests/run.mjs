@@ -411,6 +411,7 @@ await step('manifest is valid', async () => {
   const res = await page.request.get(BASE + 'manifest.webmanifest');
   const m = await res.json();
   ok(m.icons.some((i) => i.purpose === 'maskable'), 'has maskable icon');
+  ok(m.id === '/Tally/', 'origin-scoped manifest id');
   ok(m.start_url === './' && m.display === 'standalone', 'relative start_url, standalone');
   for (const i of m.icons) ok((await page.request.get(BASE + i.src)).ok(), `icon ${i.src} served`);
 });

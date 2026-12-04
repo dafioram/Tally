@@ -2,7 +2,7 @@
   "name": "Tally — Score Keeper",
   "short_name": "Tally",
   "description": "A simple offline score keeper for card games, board games and trivia.",
-  "id": "./",
+  "id": "/Tally/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

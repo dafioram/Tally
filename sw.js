@@ -3,7 +3,7 @@
 // cache in the background. Bump CACHE when you deploy changes so every file
 // is fetched fresh; the new version is used the next time the app opens.
 
-const CACHE = 'tally-v1.0.0';
+const CACHE = 'tally-v1.0.1';
 const ASSETS = [
   './',
   './index.html',
@@ -39,7 +39,7 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin || !url.href.startsWith(self.registration.scope)) return;
 
   // Page loads: fall back to the cached shell when offline.
   const isNav = req.mode === 'navigate';
